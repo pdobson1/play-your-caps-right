@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "source": "English Wikipedia player articles (CC BY-SA 4.0)",
   "players": [
     {"name":"Peter Shilton","wiki":"Peter Shilton","caps":125,"years":"1970–1990","pos":"GK","era":1980,"active":false,"look":{"skin":1,"hair":"d","style":"curly"}},
@@ -139,7 +139,7 @@
     {"name":"Morgan Gibbs-White","wiki":"Morgan Gibbs-White","caps":10,"years":"2024–","pos":"MF","era":2020,"active":true,"look":null,"asOf":"16:16, 7 October 2026 (UTC)"},
     {"name":"Anthony Gordon","wiki":"Anthony Gordon (footballer)","caps":30,"years":"2024–","pos":"FW","era":2020,"active":true,"look":{"skin":1,"hair":"m","style":"short"},"asOf":"21:55, 15 November 2026 (UTC)"},
     {"name":"Rio Ngumoha","wiki":"Rio Ngumoha","caps":4,"years":"2026–","pos":"FW","era":2020,"active":true,"look":null,"asOf":"12 November 2026 (UTC)"},
-    {"name":"Morgan Rogers","wiki":"Morgan Rogers","caps":28,"years":"2024–","pos":"FW","era":2020,"active":true,"look":{"skin":3,"hair":"k","style":"short"},"asOf":"21:55, 2 December 2026 (UTC)"},
+    {"name":"Morgan Rogers","wiki":"Morgan Rogers","caps":28,"years":"2024–","pos":"FW","era":2020,"active":true,"look":{"skin":3,"hair":"k","style":"short"},"asOf":"21:55, 15 November 2026 (UTC)"},
     {"name":"Dominic Calvert-Lewin","wiki":"Dominic Calvert-Lewin","caps":15,"years":"2020–","pos":"FW","era":2020,"active":true,"look":null,"asOf":"21:55, 15 November 2026 (UTC)"},
     {"name":"Eberechi Eze","wiki":"Eberechi Eze","caps":25,"years":"2023–","pos":"FW","era":2020,"active":true,"look":{"skin":4,"hair":"k","style":"short"},"asOf":"16:10, 7 October 2026 (UTC)"},
     {"name":"Ezri Konsa","wiki":"Ezri Konsa","caps":31,"years":"2024–","pos":"DF","era":2020,"active":true,"look":null,"asOf":"21:50, 15 November 2026 (UTC)"},
